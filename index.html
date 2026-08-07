@@ -1,0 +1,1630 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avanti Consultores | Blindaje Laboral y Outsourcing de Nómina en Venezuela</title>
+    
+    <!-- Meta tags de optimización y SEO -->
+    <meta name="description" content="Protege tu empresa de multas laborales y delega tu nómina en manos de expertos. Soluciones en LOTTT, IVSS, BANAVIH, INCES e INPSASEL en Venezuela con la garantía y profesionalismo de Avanti Consultores C.A.">
+    
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts: Inter para alta legibilidad corporativa -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome para iconografía corporativa de alta calidad -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS Personalizado adaptado al logotipo oficial J-41262448-2-removebg-preview.png -->
+    <style>
+        :root {
+            --brand-white: #FFFFFF;
+            --brand-teal-light: #129E85;     /* Verde-Teal vibrante del degradado del logo */
+            --brand-teal-dark: #0A535F;      /* Teal más oscuro para contrastes */
+            --brand-navy: #083241;           /* Azul marino profundo de las letras principales del logo */
+            --brand-orange: #F58220;         /* Naranja complementario cálido para alta conversión en CTAs */
+            --brand-graylight: #F4F7F6;      /* Gris claro balanceado con un leve tinte de fondo fresco */
+            --brand-graymedium: #54747B;     /* Gris-teal medio para textos secundarios */
+            --brand-emerald: #10B981;
+        }
+
+        /* Keyframes y animaciones premium */
+        @keyframes pulse-soft {
+            0%, 100% { transform: scale(1); box-shadow: 0 4px 20px -2px rgba(245, 130, 32, 0.45); }
+            50% { transform: scale(1.03); box-shadow: 0 6px 24px 2px rgba(245, 130, 32, 0.65); }
+        }
+
+        @keyframes pulse-danger {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.4); }
+            50% { transform: scale(1.03); box-shadow: 0 0 0 8px rgba(220, 38, 38, 0); }
+        }
+
+        @keyframes float-btn {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-6px); }
+        }
+
+        @keyframes rotate-icon {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        @keyframes stepFadeIn {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Transición global para interactivos */
+        .btn, .label-quiz, .accordion-button, .navbar-brand, #theme-toggle {
+            transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1) !important;
+        }
+
+        /* Aplicación de efectos de animaciones */
+        .animate-pulse-danger {
+            animation: pulse-danger 2s infinite ease-in-out;
+        }
+
+        .animate-pulse-soft {
+            animation: pulse-soft 2.5s infinite ease-in-out;
+        }
+
+        .animate-float {
+            animation: float-btn 3s infinite ease-in-out;
+        }
+
+        .animate-float-delayed {
+            animation: float-btn 3s infinite ease-in-out;
+            animation-delay: 1.5s;
+        }
+
+        .theme-toggle-spin {
+            animation: rotate-icon 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--brand-white);
+            color: var(--brand-navy);
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        /* Degradados Premium inspirados en el logo */
+        .gradient-brand {
+            background: linear-gradient(135deg, var(--brand-navy) 0%, var(--brand-teal-dark) 100%);
+        }
+
+        .gradient-teal {
+            background: linear-gradient(135deg, var(--brand-teal-light) 0%, var(--brand-teal-dark) 100%);
+        }
+
+        /* Sombras y efectos de alta conversión */
+        .glow-orange {
+            box-shadow: 0 4px 20px -2px rgba(245, 130, 32, 0.45);
+        }
+        
+        .glow-teal {
+            box-shadow: 0 4px 20px -2px rgba(18, 158, 133, 0.4);
+        }
+
+        /* Botones personalizados con micro-interacciones */
+        .btn-brand-orange {
+            background-color: var(--brand-orange);
+            color: var(--brand-white);
+            font-weight: 700;
+            border: none;
+        }
+        .btn-brand-orange:hover {
+            background-color: #df6d13;
+            color: var(--brand-white);
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 8px 24px -2px rgba(245, 130, 32, 0.55);
+        }
+        .btn-brand-orange:active {
+            transform: translateY(-1px) scale(0.98);
+        }
+
+        .btn-brand-teal {
+            background-color: var(--brand-teal-light);
+            color: var(--brand-white);
+            font-weight: 700;
+            border: none;
+        }
+        .btn-brand-teal:hover {
+            background-color: var(--brand-teal-dark);
+            color: var(--brand-white);
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 8px 24px -2px rgba(18, 158, 133, 0.4);
+        }
+        .btn-brand-teal:active {
+            transform: translateY(-1px) scale(0.98);
+        }
+
+        .btn-brand-navy {
+            background-color: var(--brand-navy);
+            color: var(--brand-white);
+            font-weight: 700;
+            border: none;
+        }
+        .btn-brand-navy:hover {
+            background-color: #05212c;
+            color: var(--brand-white);
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 8px 24px -2px rgba(8, 50, 65, 0.35);
+        }
+        .btn-brand-navy:active {
+            transform: translateY(-1px) scale(0.98);
+        }
+
+        .btn-outline-brand {
+            border: 2px solid var(--brand-teal-light);
+            color: var(--brand-teal-light);
+            background-color: transparent;
+            font-weight: 700;
+        }
+        .btn-outline-brand:hover {
+            border-color: var(--brand-teal-dark);
+            color: var(--brand-white);
+            background-color: var(--brand-teal-light);
+            transform: translateY(-3px) scale(1.02);
+        }
+        .btn-outline-brand:active {
+            transform: translateY(-1px) scale(0.98);
+        }
+
+        /* Elevación de tarjetas de servicios */
+        .service-card {
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 16px 32px -4px rgba(8, 50, 65, 0.12) !important;
+            border-color: var(--brand-teal-light) !important;
+        }
+
+        /* Fondos alternativos estructurados */
+        .bg-brand-gray {
+            background-color: var(--brand-graylight);
+        }
+
+        .bg-brand-navy-dark {
+            background-color: var(--brand-navy);
+        }
+
+        /* Animación suave para elementos interactivos */
+        .img-hover-zoom {
+            transition: transform 0.5s ease;
+        }
+        .img-hover-zoom:hover {
+            transform: scale(1.03);
+        }
+
+        /* Clases auxiliares para el Quiz interactivo */
+        .quiz-step {
+            animation: stepFadeIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .label-quiz {
+            transition: all 0.25s ease;
+            border: 1px solid rgba(84, 116, 123, 0.25) !important;
+        }
+        .label-quiz:hover {
+            border-color: var(--brand-teal-light) !important;
+            background-color: rgba(18, 158, 133, 0.05) !important;
+            transform: translateX(4px);
+        }
+        .label-quiz input[type="radio"]:checked + span {
+            color: var(--brand-teal-light);
+        }
+
+        /* Ocultar scrollbars de forma limpia */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        body.dark-mode {
+            --brand-white: #0c1a24;
+            --brand-navy: #f1f5f9;
+            --brand-graylight: #132430;
+            --brand-graymedium: #94a3b8;
+        }
+        
+        body.dark-mode {
+            background-color: var(--brand-white);
+            color: var(--brand-navy);
+        }
+
+        body.dark-mode .navbar,
+        body.dark-mode .bg-white {
+            background-color: var(--brand-white) !important;
+            color: var(--brand-navy) !important;
+        }
+
+        body.dark-mode .navbar-brand img {
+            /* Sutil resplandor en modo oscuro para legibilidad del logo */
+            filter: drop-shadow(0px 0px 8px rgba(255, 255, 255, 0.45)) brightness(1.1);
+        }
+
+        body.dark-mode .bg-brand-gray {
+            background-color: var(--brand-graylight) !important;
+        }
+
+        body.dark-mode .text-dark {
+            color: #ffffff !important;
+        }
+
+        body.dark-mode .text-muted,
+        body.dark-mode .text-light.text-opacity-75 {
+            color: #94a3b8 !important;
+        }
+
+        body.dark-mode .border-light,
+        body.dark-mode .border-bottom {
+            border-color: #1e293b !important;
+        }
+
+        body.dark-mode .accordion-item {
+            background-color: var(--brand-graylight) !important;
+            border-color: #1e293b !important;
+        }
+
+        body.dark-mode .accordion-button {
+            background-color: var(--brand-graylight) !important;
+            color: var(--brand-navy) !important;
+        }
+
+        body.dark-mode .accordion-button::after {
+            filter: invert(1);
+        }
+
+        body.dark-mode .accordion-button:not(.collapsed) {
+            background-color: #1e293b !important;
+            color: var(--brand-teal-light) !important;
+        }
+
+        body.dark-mode .bg-dark {
+            background-color: #07121a !important;
+        }
+
+        body.dark-mode .quiz-step label.label-quiz {
+            border-color: rgba(148, 163, 184, 0.25) !important;
+        }
+
+        body.dark-mode .quiz-step label.label-quiz:hover {
+            border-color: var(--brand-teal-light) !important;
+            background-color: rgba(18, 158, 133, 0.1) !important;
+        }
+
+        body.dark-mode #theme-toggle {
+            color: #f1f5f9 !important;
+            background-color: rgba(255, 255, 255, 0.1) !important;
+        }
+
+        body.dark-mode #booking-modal .bg-white {
+            background-color: var(--brand-graylight) !important;
+            color: var(--brand-navy) !important;
+        }
+
+        body.dark-mode #booking-modal input,
+        body.dark-mode #booking-modal select {
+            background-color: var(--brand-white) !important;
+            color: var(--brand-navy) !important;
+            border-color: rgba(148, 163, 184, 0.3) !important;
+        }
+
+        body.dark-mode .service-card:hover {
+            box-shadow: 0 16px 32px -4px rgba(18, 158, 133, 0.25) !important;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Encabezado Minimalista (Sin menús de fuga para maximizar conversiones) -->
+    <header class="navbar navbar-expand-lg sticky-top bg-white border-bottom border-light shadow-sm py-2">
+        <div class="container d-flex justify-content-between align-items-center">
+            <!-- Logotipo oficial extraído de J-41262448-2-removebg-preview.png -->
+            <a href="#" class="navbar-brand d-flex align-items-center text-decoration-none">
+                <img src="J-41262448-2-removebg-preview.png" 
+                     alt="Avanti Consultores C.A." 
+                     class="img-fluid" 
+                     style="max-height: 52px; width: auto;"
+                     onerror="this.onerror=null; this.src='https://placehold.co/180x52/083241/ffffff?text=Avanti+Consultores';">
+            </a>
+            
+            <div class="d-flex align-items-center">
+                <!-- Botón de Modo Claro / Oscuro -->
+                <button id="theme-toggle" class="btn btn-link text-decoration-none p-0 rounded-circle me-3 border-0 d-flex align-items-center justify-content-center" aria-label="Cambiar tema" style="color: var(--brand-navy); font-size: 1.25rem; width: 40px; height: 40px; background-color: rgba(8, 50, 65, 0.05);">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <!-- Botón de Emergencia (CTA Directo a WhatsApp para Inspecciones Urgentes con animación pulsante mejorada) -->
+                <a href="https://wa.me/58415434443?text=Hola%20Avanti%20Consultores,%20necesitamos%20asesor%C3%ADa%20urgente%20por%20una%20inspecci%C3%B3n%20laboral." 
+                   target="_blank" 
+                   class="btn btn-outline-danger rounded-pill px-3 py-2 fw-bold d-flex align-items-center gap-2 shadow-sm animate-pulse-danger" 
+                   style="font-size: 0.85rem; border-color: #fca5a5; background-color: #fff5f5; color: #dc2626;">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    <span class="d-none d-md-inline">¿Urgencia con una inspección?</span>
+                    <span class="d-md-none">¿Inspección Urgente?</span>
+                    <span class="fw-black text-decoration-underline ms-1" style="color: var(--brand-navy);">Escríbenos</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- 2. Hero Section (H1 de Beneficio + Subtítulo de Dolor + Dual CTA con animaciones suaves) -->
+    <section class="position-relative bg-brand-gray py-5 overflow-hidden" style="background: linear-gradient(180deg, var(--brand-graylight) 0%, #FFFFFF 100%);">
+        <!-- Decoraciones estéticas de fondo inspiradas en la marca -->
+        <div class="position-absolute rounded-circle filter blur-3xl pointer-events-none" style="top: 10%; right: -50px; width: 350px; height: 350px; background-color: rgba(18, 158, 133, 0.05); z-index: 1;"></div>
+        <div class="position-absolute rounded-circle filter blur-3xl pointer-events-none" style="bottom: 10%; left: -50px; width: 300px; height: 300px; background-color: rgba(245, 130, 32, 0.03); z-index: 1;"></div>
+
+        <div class="container position-relative" style="z-index: 2;">
+            <div class="row align-items-center gy-5">
+                
+                <!-- Columna Izquierda: Mensajes Clave -->
+                <div class="col-lg-7 text-center text-lg-start">
+                    <div class="d-inline-flex align-items-center gap-2 px-3 py-1.5 rounded-pill mb-3" style="background-color: rgba(18, 158, 133, 0.1); color: var(--brand-navy); font-weight: 700; font-size: 0.85rem;">
+                        <span class="spinner-grow spinner-grow-sm" style="color: var(--brand-teal-light); width: 10px; height: 10px;" role="status"></span>
+                        Asesoría Laboral y Nómina Adaptada a la LOTTT
+                    </div>
+                    
+                    <h1 class="display-5 fw-black text-dark tracking-tight mb-3" style="font-weight: 900; color: var(--brand-navy) !important; line-height: 1.15;">
+                        Protege tu empresa de <span class="position-relative d-inline-block" style="color: var(--brand-teal-light);">multas laborales<span class="position-absolute start-0 bottom-0 w-100 rounded-pill" style="height: 5px; background-color: rgba(18, 158, 133, 0.25);"></span></span> y delega tu nómina en manos expertas.
+                    </h1>
+                    
+                    <p class="lead mb-4" style="font-weight: 500; font-size: 1.1rem; line-height: 1.7; color: var(--brand-graymedium);">
+                        Gestionamos tus cálculos de nómina, liquidaciones, vacaciones y parafiscales <span class="fw-bold" style="color: var(--brand-navy);">(IVSS, BANAVIH, INCES)</span> bajo la estricta normativa de la LOTTT en Venezuela. Tú te enfocas en crecer; nosotros nos encargamos del blindaje legal.
+                    </p>
+                    
+                    <!-- Tarjeta de Beneficios Express con efecto elevador suave -->
+                    <div class="row g-3 mb-4 justify-content-center justify-content-lg-start">
+                        <div class="col-sm-4 col-11">
+                            <div class="bg-white p-3 rounded-4 border border-light shadow-sm d-flex align-items-center gap-2 service-card">
+                                <i class="fa-solid fa-shield-halved fs-5" style="color: var(--brand-teal-light);"></i>
+                                <span class="fw-bold text-dark" style="font-size: 0.75rem; line-height: 1.2;">Cero Sanciones Laborales</span>
+                            </div>
+                        </div>
+                        <div class="col-sm-4 col-11">
+                            <div class="bg-white p-3 rounded-4 border border-light shadow-sm d-flex align-items-center gap-2 service-card">
+                                <i class="fa-solid fa-clock-rotate-left fs-5" style="color: var(--brand-teal-light);"></i>
+                                <span class="fw-bold text-dark" style="font-size: 0.75rem; line-height: 1.2;">Cálculos en Récord</span>
+                            </div>
+                        </div>
+                        <div class="col-sm-4 col-11">
+                            <div class="bg-white p-3 rounded-4 border border-light shadow-sm d-flex align-items-center gap-2 service-card">
+                                <i class="fa-solid fa-circle-check fs-5" style="color: var(--brand-teal-light);"></i>
+                                <span class="fw-bold text-dark" style="font-size: 0.75rem; line-height: 1.2;">Garantía de Precisión</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dual CTA Activo con efectos de conversión premium -->
+                    <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center justify-content-lg-start mb-2">
+                        <button onclick="openBookingModal()" class="btn btn-brand-orange px-4 py-3 rounded-3 animate-pulse-soft fs-6 d-flex align-items-center justify-content-center gap-2">
+                            <i class="fa-solid fa-calendar-check text-white fs-5"></i>
+                            Agendar Diagnóstico Gratuito
+                        </button>
+                        
+                        <a href="#test-express" class="btn btn-outline-brand px-4 py-3 rounded-3 d-flex align-items-center justify-content-center gap-2">
+                            <i class="fa-solid fa-clipboard-question fs-5"></i>
+                            Evaluar Riesgo con Test Express
+                        </a>
+                    </div>
+                    
+                    <p class="text-muted fst-italic mt-2" style="font-size: 0.75rem;">
+                        * Sesión de diagnóstico inicial de 15 minutos vía Zoom/Google Meet. Sin ningún tipo de compromiso de contratación.
+                    </p>
+                </div>
+                
+                <!-- Columna Derecha: Imagen Corporativa Hiperrealista Ejecutiva -->
+                <div class="col-lg-5 position-relative mt-5 mt-lg-0">
+                    <div class="mx-auto" style="max-width: 420px;">
+                        <div class="position-absolute top-0 start-0 w-100 h-100 rounded-5 opacity-10 transform rotate-3 scale-105" style="background: linear-gradient(135deg, var(--brand-teal-light), var(--brand-orange));"></div>
+                        
+                        <!-- Imagen representativa de una junta ejecutiva con alta confianza en Venezuela -->
+                        <div class="position-relative overflow-hidden rounded-5 shadow-lg bg-dark border border-white border-4">
+                            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&q=80&w=600&h=700" 
+                                 alt="Consultoría de recursos humanos y nómina en Venezuela" 
+                                 class="w-100 h-auto object-cover opacity-90 img-hover-zoom"
+                                 onerror="this.onerror=null; this.src='https://placehold.co/600x700/083241/ffffff?text=Asesor%C3%ADa+Laboral+Avanti'">
+                            
+                            <div class="position-absolute bottom-0 start-0 end-0 p-4 text-white" style="background: linear-gradient(180deg, transparent 0%, rgba(8, 50, 65, 0.95) 100%);">
+                                <div class="d-flex align-items-center gap-3 mb-2">
+                                    <div class="d-flex">
+                                        <div class="rounded-circle d-flex align-items-center justify-content-center text-white border border-dark border-2 fw-bold" style="width: 32px; height: 32px; font-size: 9px; background-color: var(--brand-teal-light);">CEO</div>
+                                        <div class="rounded-circle bg-warning d-flex align-items-center justify-content-center text-white border border-dark border-2 fw-bold" style="width: 32px; height: 32px; font-size: 9px; margin-left: -8px;">HR</div>
+                                    </div>
+                                    <span class="text-uppercase tracking-wider text-light" style="font-size: 10px; font-weight: 600;">Confianza Corporativa</span>
+                                </div>
+                                <p class="small fst-italic mb-0 text-light text-opacity-90">
+                                    "Delegar el cálculo de prestaciones e INCES en Avanti nos salvó de un error crítico de auditoría patronal."
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Indicador Flotante 1: Solvencia -->
+                        <div class="position-absolute bg-white p-3 rounded-4 shadow-lg border border-light d-none d-sm-block service-card" style="top: -20px; left: -30px; max-width: 190px;">
+                            <div class="d-flex align-items-center gap-2 text-success mb-1">
+                                <i class="fa-solid fa-circle-check fs-6" style="color: var(--brand-teal-light);"></i>
+                                <span class="fw-black text-uppercase" style="font-size: 10px; color: var(--brand-teal-light);">Solvencia Garantizada</span>
+                            </div>
+                            <p class="small fw-bold text-dark mb-0" style="font-size: 11px; line-height: 1.2;">Cumplimiento impecable de cuentas patronales.</p>
+                        </div>
+                        
+                        <!-- Indicador Flotante 2: Ahorro de tiempo -->
+                        <div class="position-absolute bg-white p-3 rounded-4 shadow-lg border border-light d-none d-sm-block service-card" style="bottom: -20px; right: -20px; max-width: 190px;">
+                            <div class="d-flex align-items-center gap-2 mb-1" style="color: var(--brand-orange);">
+                                <i class="fa-solid fa-percent fs-6"></i>
+                                <span class="fw-black text-uppercase" style="font-size: 10px;">Ahorro del 80%</span>
+                            </div>
+                            <p class="small fw-bold text-dark mb-0" style="font-size: 11px; line-height: 1.2;">Reducción del tiempo administrativo interno.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 3. Barra de Confianza (Organismos Estatales y Cumplimiento Técnico) -->
+    <section class="bg-brand-navy-dark text-white py-5 border-top border-secondary border-opacity-25" style="background-color: var(--brand-navy);">
+        <div class="container text-center">
+            <p class="text-uppercase tracking-widest fw-bold mb-4" style="font-size: 11px; color: var(--brand-teal-light) !important;">
+                Expertos en el cumplimiento de normativas ante entes públicos
+            </p>
+            
+            <div class="row g-4 justify-content-center align-items-center opacity-75">
+                <div class="col-6 col-md-2.4 col-lg d-flex flex-column align-items-center">
+                    <span class="fs-4 fw-black tracking-widest">IVSS</span>
+                    <span class="text-uppercase text-muted tracking-wider" style="font-size: 9px; font-weight: bold;">Seguridad Social</span>
+                </div>
+                <div class="col-6 col-md-2.4 col-lg d-flex flex-column align-items-center">
+                    <span class="fs-4 fw-black tracking-widest">BANAVIH</span>
+                    <span class="text-uppercase text-muted tracking-wider" style="font-size: 9px; font-weight: bold;">Fondo de Vivienda</span>
+                </div>
+                <div class="col-6 col-md-2.4 col-lg d-flex flex-column align-items-center">
+                    <span class="fs-4 fw-black tracking-widest">INCES</span>
+                    <span class="text-uppercase text-muted tracking-wider" style="font-size: 9px; font-weight: bold;">Capacitación Tributaria</span>
+                </div>
+                <div class="col-6 col-md-2.4 col-lg d-flex flex-column align-items-center">
+                    <span class="fs-4 fw-black tracking-widest">INPSASEL</span>
+                    <span class="text-uppercase text-muted tracking-wider" style="font-size: 9px; font-weight: bold;">Salud y Seguridad</span>
+                </div>
+                <div class="col-12 col-md-2.4 col-lg d-flex flex-column align-items-center mt-3 mt-md-0">
+                    <span class="fs-4 fw-black tracking-widest">MINISTERIO</span>
+                    <span class="text-uppercase text-muted tracking-wider" style="font-size: 9px; font-weight: bold;">Del Trabajo (LOTTT)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 4. Agitación del Dolor (Los "3 Fantasmas" del empresario venezolano) -->
+    <section class="py-5 bg-brand-gray">
+        <div class="container py-4">
+            <div class="text-center max-w-2xl mx-auto mb-5">
+                <span class="text-uppercase tracking-widest fw-extrabold mb-2 d-block" style="font-size: 11px; color: var(--brand-orange);">Tranquilidad Corporativa</span>
+                <h2 class="fw-black tracking-tight display-6 mb-3" style="color: var(--brand-navy) !important;">
+                    Gestionar personal en Venezuela no tiene por qué ser un dolor de cabeza constante
+                </h2>
+                <p class="leading-relaxed max-w-xl mx-auto" style="font-weight: 500; color: var(--brand-graymedium);">
+                    Las regulaciones cambiantes de la LOTTT y las auditorías de entes fiscales exigen precisión absoluta. ¿Te identificas con alguna de estas situaciones comunes?
+                </p>
+            </div>
+            
+            <div class="row g-4 mt-2">
+                <!-- Fantasma 1 -->
+                <div class="col-md-4">
+                    <div class="bg-white p-4 rounded-4 border border-light h-100 shadow-sm d-flex flex-column justify-content-between position-relative overflow-hidden service-card">
+                        <div>
+                            <div class="rounded-3 d-flex align-items-center justify-content-center text-danger mb-4" style="width: 50px; height: 50px; background-color: #fff5f5;">
+                                <i class="fa-solid fa-calculator fs-4"></i>
+                            </div>
+                            <h3 class="h5 fw-bold text-dark mb-3">La pesadilla de los parafiscales</h3>
+                            <p class="small text-muted mb-4" style="line-height: 1.6;">
+                                ¿Pierdes días enteros cuadrando las engorrosas planillas del <strong>IVSS, BANAVIH o INCES</strong> y temes una multa imprevista por un simple error de transcripción o retraso?
+                            </p>
+                        </div>
+                        <div class="position-absolute bottom-0 start-0 end-0 rounded-bottom" style="height: 4px; background-color: #fca5a5;"></div>
+                    </div>
+                </div>
+                
+                <!-- Fantasma 2 -->
+                <div class="col-md-4">
+                    <div class="bg-white p-4 rounded-4 border border-light h-100 shadow-sm d-flex flex-column justify-content-between position-relative overflow-hidden service-card">
+                        <div>
+                            <div class="rounded-3 d-flex align-items-center justify-content-center mb-4" style="width: 50px; height: 50px; background-color: #fffbeb; color: var(--brand-orange);">
+                                <i class="fa-solid fa-scale-unbalanced-flip fs-4"></i>
+                            </div>
+                            <h3 class="h5 fw-bold text-dark mb-3">Cálculos complejos de la LOTTT</h3>
+                            <p class="small text-muted mb-4" style="line-height: 1.6;">
+                                El cálculo de prestaciones sociales, vacaciones acumuladas y liquidaciones es sumamente delicado. Un error matemático o de procedimiento puede generar reclamos y juicios costosos.
+                            </p>
+                        </div>
+                        <div class="position-absolute bottom-0 start-0 end-0 rounded-bottom" style="height: 4px; background-color: #fde047;"></div>
+                    </div>
+                </div>
+                
+                <!-- Fantasma 3 -->
+                <div class="col-md-4">
+                    <div class="bg-white p-4 rounded-4 border border-light h-100 shadow-sm d-flex flex-column justify-content-between position-relative overflow-hidden service-card">
+                        <div>
+                            <div class="rounded-3 d-flex align-items-center justify-content-center mb-4" style="width: 50px; height: 50px; background-color: rgba(18, 158, 133, 0.08); color: var(--brand-teal-light);">
+                                <i class="fa-solid fa-dollar-sign fs-4"></i>
+                            </div>
+                            <h3 class="h5 fw-bold text-dark mb-3">Falta de claridad en divisas</h3>
+                            <p class="small text-muted mb-4" style="line-height: 1.6;">
+                                Administrar nóminas mixtas (Bolívares y dólares) sin un criterio legal estricto genera un vacío de control y un riesgo muy alto ante eventuales fiscalizaciones del Estado.
+                            </p>
+                        </div>
+                        <div class="position-absolute bottom-0 start-0 end-0 rounded-bottom" style="height: 4px; background-color: var(--brand-teal-light);"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-5 text-center rounded-4 p-4 border border-info border-opacity-25 max-w-2xl mx-auto service-card" style="background-color: rgba(18, 158, 133, 0.05); max-width: 720px;">
+                <span class="small fw-bold text-dark">
+                    💡 ¡No corras riesgos innecesarios! Tu enfoque debe estar en hacer crecer tu negocio; nosotros nos encargamos de construir el blindaje legal que tu empresa necesita.
+                </span>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 5. Solución Modular (Nuestros Servicios de Consultoría con tarjetas elevables) -->
+    <section id="servicios" class="py-5 bg-white">
+        <div class="container py-4">
+            <div class="text-center max-w-2xl mx-auto mb-5">
+                <span class="text-uppercase tracking-widest fw-extrabold mb-2 d-block" style="font-size: 11px; color: var(--brand-teal-light);">Soluciones Modulares</span>
+                <h2 class="fw-black tracking-tight display-6 mb-3" style="color: var(--brand-navy) !important;">
+                    Estructuras a la medida de tu operation empresarial
+                </h2>
+                <p class="leading-relaxed max-w-xl mx-auto" style="font-weight: 500; color: var(--brand-graymedium);">
+                    Ofrecemos un ecosistema de servicios robusto diseñado para blindar a tu compañía en todos los frentes administrativos y fiscales.
+                </p>
+            </div>
+            
+            <div class="row g-4">
+                
+                <!-- Tarjeta de Servicio 1 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="bg-brand-gray p-4 rounded-4 border border-light h-100 d-flex flex-column justify-content-between service-card">
+                        <div>
+                            <div class="rounded-3 text-white d-flex align-items-center justify-content-center mb-4 shadow" style="width: 50px; height: 50px; background-color: var(--brand-teal-light);">
+                                <i class="fa-solid fa-file-invoice-dollar fs-5"></i>
+                            </div>
+                            <h3 class="h6 fw-bold mb-3" style="color: var(--brand-navy);">Outsourcing de Nómina Express</h3>
+                            <p class="text-muted mb-0" style="font-size: 0.8rem; line-height: 1.6;">
+                                Olvídate de Excel. Calculamos sueldos, vacaciones, utilidades y prestaciones sociales de forma exacta, puntual y adaptada a pagos híbridos (Bolívares y Divisas).
+                            </p>
+                        </div>
+                        <div class="pt-4 mt-4 border-top border-light-subtle">
+                            <button onclick="openBookingModal()" class="btn btn-link text-decoration-none p-0 fw-bold d-flex align-items-center gap-1 hover:gap-2" style="font-size: 0.8rem; color: var(--brand-teal-light) !important;">
+                                Me interesa esta opción <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de Servicio 2 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="bg-brand-gray p-4 rounded-4 border border-light h-100 d-flex flex-column justify-content-between service-card">
+                        <div>
+                            <div class="rounded-3 text-white d-flex align-items-center justify-content-center mb-4 shadow" style="width: 50px; height: 50px; background-color: var(--brand-teal-light);">
+                                <i class="fa-solid fa-building-circle-check fs-5"></i>
+                            </div>
+                            <h3 class="h6 fw-bold mb-3" style="color: var(--brand-navy);">Gestión e Inscripción Parafiscal</h3>
+                            <p class="text-muted mb-0" style="font-size: 0.8rem; line-height: 1.6;">
+                                Mantenemos tu empresa solvente ante el IVSS, BANAVIH e INCES. Nos encargamos de los movimientos de personal, declaraciones periódicas y gestiones oficiales.
+                            </p>
+                        </div>
+                        <div class="pt-4 mt-4 border-top border-light-subtle">
+                            <button onclick="openBookingModal()" class="btn btn-link text-decoration-none p-0 fw-bold d-flex align-items-center gap-1 hover:gap-2" style="font-size: 0.8rem; color: var(--brand-teal-light) !important;">
+                                Me interesa esta opción <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de Servicio 3 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="bg-brand-gray p-4 rounded-4 border border-light h-100 d-flex flex-column justify-content-between service-card">
+                        <div>
+                            <div class="rounded-3 text-white d-flex align-items-center justify-content-center mb-4 shadow" style="width: 50px; height: 50px; background-color: var(--brand-teal-light);">
+                                <i class="fa-solid fa-user-shield fs-5"></i>
+                            </div>
+                            <h3 class="h6 fw-bold mb-3" style="color: var(--brand-navy);">Auditoría Laboral Preventiva</h3>
+                            <p class="text-muted mb-0" style="font-size: 0.8rem; line-height: 1.6;">
+                                Revisamos minuciosamente tus contratos, expedientes de personal y reglamentos internos para corregir brechas antes de que una fiscalización imprevista ocurra.
+                            </p>
+                        </div>
+                        <div class="pt-4 mt-4 border-top border-light-subtle">
+                            <button onclick="openBookingModal()" class="btn btn-link text-decoration-none p-0 fw-bold d-flex align-items-center gap-1 hover:gap-2" style="font-size: 0.8rem; color: var(--brand-teal-light) !important;">
+                                Me interesa esta opción <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de Servicio 4 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="bg-brand-gray p-4 rounded-4 border border-light h-100 d-flex flex-column justify-content-between service-card">
+                        <div>
+                            <div class="rounded-3 text-white d-flex align-items-center justify-content-center mb-4 shadow" style="width: 50px; height: 50px; background-color: var(--brand-teal-light);">
+                                <i class="fa-solid fa-graduation-cap fs-5"></i>
+                            </div>
+                            <h3 class="h6 fw-bold mb-3" style="color: var(--brand-navy);">Capacitación In-Company</h3>
+                            <p class="text-muted mb-0" style="font-size: 0.8rem; line-height: 1.6;">
+                                Formamos y actualizamos a tu equipo administrativo en reformas legales vigentes, mejores metodologías de cálculo laboral y prevención de conflictos.
+                            </p>
+                        </div>
+                        <div class="pt-4 mt-4 border-top border-light-subtle">
+                            <button onclick="openBookingModal()" class="btn btn-link text-decoration-none p-0 fw-bold d-flex align-items-center gap-1 hover:gap-2" style="font-size: 0.8rem; color: var(--brand-teal-light) !important;">
+                                Me interesa esta opción <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 6. Lead Magnet Interactivo (Test de Cumplimiento de 5 Preguntas con Generador de Reporte) -->
+    <section id="test-express" class="py-5 bg-brand-navy-dark text-white position-relative overflow-hidden" style="background-color: var(--brand-navy) !important;">
+        <div class="position-absolute rounded-circle filter blur-3xl pointer-events-none" style="top: -100px; left: -100px; width: 400px; height: 400px; background-color: rgba(18, 158, 133, 0.15);"></div>
+        <div class="position-absolute rounded-circle filter blur-3xl pointer-events-none" style="bottom: -100px; right: -100px; width: 400px; height: 400px; background-color: rgba(245, 130, 32, 0.1);"></div>
+        
+        <div class="container position-relative py-4" style="z-index: 2;">
+            <div class="text-center max-w-xl mx-auto mb-5">
+                <span class="text-uppercase tracking-widest bg-opacity-10 px-3 py-1.5 rounded-pill d-inline-block mb-3" style="font-size: 11px; color: var(--brand-orange) !important; background-color: rgba(245, 130, 32, 0.15);">Auditoría Digital al Instante</span>
+                <h2 class="fw-black tracking-tight display-6 mb-3">
+                    ¿Está tu empresa 100% blindada ante una inspección?
+                </h2>
+                <p class="small text-light text-opacity-75 max-w-xl mx-auto mb-0">
+                    Completa este test dinámico de 5 preguntas basado en las normativas actuales de la LOTTT y obtén un diagnóstico de vulnerabilidad legal inmediato de forma 100% confidencial.
+                </p>
+            </div>
+
+            <!-- Caja Principal del Test Interactivo -->
+            <div class="bg-dark bg-opacity-50 border border-secondary border-opacity-25 rounded-5 p-4 p-md-5 shadow mx-auto" style="max-width: 780px; background-color: rgba(8, 50, 65, 0.65) !important;">
+                
+                <!-- Barra de Progreso del Test -->
+                <div class="mb-4" id="quiz-progress-container">
+                    <div class="d-flex justify-content-between text-muted fw-semibold mb-2" style="font-size: 0.75rem;">
+                        <span class="text-light">Paso <span id="current-step-num">1</span> de 5</span>
+                        <span id="quiz-percent" style="color: var(--brand-teal-light);">20% completado</span>
+                    </div>
+                    <div class="progress rounded-pill" style="height: 10px; background-color: rgba(255, 255, 255, 0.1);">
+                        <div id="quiz-progress-bar" class="progress-bar rounded-pill" role="progressbar" style="width: 20%; background: linear-gradient(90deg, var(--brand-teal-light), var(--brand-orange));" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                </div>
+
+                <!-- Formulario Dinámico Multi-Paso -->
+                <form id="interactive-quiz-form" onsubmit="handleQuizSubmit(event)">
+                    
+                    <!-- Pregunta 1 -->
+                    <div class="quiz-step" data-step="1">
+                        <h3 class="h5 fw-bold mb-4">1. ¿Llevas el registro de horas extras firmado y autorizado debidamente de acuerdo con la LOTTT?</h3>
+                        <div class="d-flex flex-column gap-3">
+                            <label class="d-flex align-items-center gap-3 p-3 rounded-4 bg-dark bg-opacity-25 border border-secondary border-opacity-50 cursor-pointer label-quiz">
+                                <input type="radio" name="p1" value="si" required class="form-check-input" style="background-color: transparent; border-color: var(--brand-teal-light);">
+                                <span class="small fw-semibold text-light">Sí, lo llevamos al día de forma impecable</span>
+                            </label>
+                            <label class="d-flex align-items-center gap-3 p-3 rounded-4 bg-dark bg-opacity-25 border border-secondary border-opacity-50 cursor-pointer label-quiz">
+                                <input type="radio" name="p1" value="no" class="form-check-input" style="background-color: transparent; border-color: var(--brand-teal-light);">
+                                <span class="small fw-semibold text-light">No, rara vez registramos formalmente las horas extras</span>
+                            </label>
+                            <label class="d-flex align-items-center gap-3 p-3 rounded-4 bg-dark bg-opacity-25 border border-secondary border-opacity-50 cursor-pointer label-quiz">
+                                <input type="radio" name="p1" value="ns" class="form-check-input" style="background-color: transparent; border-color: var(--brand-teal-light);">
+                                <span class="small fw-semibold text-light">No estoy seguro de los requisitos exactos de dicho formato</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Pregunta 2 -->
+                    <div class="quiz-step d-none" data-step="2">
+                        <h3 class="h5 fw-bold mb-4">2. ¿Tus pagos en divisas están debidamente reflejados en los recibos de nómina bajo el concepto legal correspondiente?</h3>
+                        <div class="d-flex flex-column gap-3">
+                            <label class="d-flex align-items-center gap-3 p-3 rounded-4 bg-dark bg-opacity-25 border border-secondary border-opacity-50 cursor-pointer label-quiz">
+                                <input type="radio" name="p2" value="si" class="form-check-input" style="background-color: transparent; border-color: var(--brand-teal-light);">
+                                <span class="small fw-semibold text-light">Sí, todo está perfectamente estructurado legalmente</span>
+                            </label>
+                            <label class="d-flex align-items-center gap-3 p-3 rounded-4 bg-dark bg-opacity-25 border border-secondary border-opacity-50 cursor-pointer label-quiz">
+                                <input type="radio" name="p2" value="no" class="form-check-input" style="background-color: transparent; border-color: var(--brand-teal-light);">
+                                <span class="small fw-semibold text-light">No, los pagos en divisas se manejan fuera de los recibos ordinarios</span>
+                            </label>
+                            <label class="d-flex align-items-center gap-3 p-3 rounded-4 bg-dark bg-opacity-25 border border-secondary border-opacity-50 cursor-pointer label-quiz">
+                                <input type="radio" name="p2" value="parcial" class="form-check-input" style="background-color: transparent; border-color: var(--brand-teal-light);">
+                                <span class="small fw-semibold text-light">Parcialmente (solo algunos empleados o ciertos bonos informales)</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Pregunta 3 -->
+                    <div class="quiz-step d-none" data-step="3">
+                        <h3 class="h5 fw-bold mb-4">3. ¿Cuentas con las solvencias patronales actualizadas de INCES y BANAVIH?</h3>
+                        <div class="d-flex flex-column gap-3">
+                            <label class="d-flex align-items-center gap-3 p-3 rounded-4 bg-dark bg-opacity-25 border border-secondary border-opacity-50 cursor-pointer label-quiz">
+                                <input type="radio" name="p3" value="si" class="form-check-input" style="background-color: transparent; border-color: var(--brand-teal-light);">
+                                <span class="small fw-semibold text-light">Sí, ambas solvencias se mantienen completamente vigentes</span>
+                            </label>
+                            <label class="d-flex align-items-center gap-3 p-3 rounded-4 bg-dark bg-opacity-25 border border-secondary border-opacity-50 cursor-pointer label-quiz">
+                                <input type="radio" name="p3" value="no" class="form-check-input" style="background-color: transparent; border-color: var(--brand-teal-light);">
+                                <span class="small fw-semibold text-light">No, tenemos retrasos administrativos en los pagos o en el registro</span>
+                            </label>
+                            <label class="d-flex align-items-center gap-3 p-3 rounded-4 bg-dark bg-opacity-25 border border-secondary border-opacity-50 cursor-pointer label-quiz">
+                                <input type="radio" name="p3" value="tramite" class="form-check-input" style="background-color: transparent; border-color: var(--brand-teal-light);">
+                                <span class="small fw-semibold text-light">Actualmente están en trámite o en re-negociación</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Pregunta 4 -->
+                    <div class="quiz-step d-none" data-step="4">
+                        <h3 class="h5 fw-bold mb-4">4. ¿Tienes debidamente constituido y registrado el Comité de Seguridad y Salud Laboral (LOPCYMAT / INPSASEL)?</h3>
+                        <div class="d-flex flex-column gap-3">
+                            <label class="d-flex align-items-center gap-3 p-3 rounded-4 bg-dark bg-opacity-25 border border-secondary border-opacity-50 cursor-pointer label-quiz">
+                                <input type="radio" name="p4" value="si" class="form-check-input" style="background-color: transparent; border-color: var(--brand-teal-light);">
+                                <span class="small fw-semibold text-light">Sí, está formalmente registrado y activo con delegados elegidos</span>
+                            </label>
+                            <label class="d-flex align-items-center gap-3 p-3 rounded-4 bg-dark bg-opacity-25 border border-secondary border-opacity-50 cursor-pointer label-quiz">
+                                <input type="radio" name="p4" value="no" class="form-check-input" style="background-color: transparent; border-color: var(--brand-teal-light);">
+                                <span class="small fw-semibold text-light">No, no lo tenemos formalizado aún</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Pregunta 5 -->
+                    <div class="quiz-step d-none" data-step="5">
+                        <h3 class="h5 fw-bold mb-4">5. ¿Cuántos empleados directos tiene tu empresa actualmente?</h3>
+                        <div class="d-flex flex-column gap-3">
+                            <label class="d-flex align-items-center gap-3 p-3 rounded-4 bg-dark bg-opacity-25 border border-secondary border-opacity-50 cursor-pointer label-quiz">
+                                <input type="radio" name="p5" value="pyme" class="form-check-input" style="background-color: transparent; border-color: var(--brand-teal-light);">
+                                <span class="small fw-semibold text-light">De 1 a 10 colaboradores</span>
+                            </label>
+                            <label class="d-flex align-items-center gap-3 p-3 rounded-4 bg-dark bg-opacity-25 border border-secondary border-opacity-50 cursor-pointer label-quiz">
+                                <input type="radio" name="p5" value="mediana" class="form-check-input" style="background-color: transparent; border-color: var(--brand-teal-light);">
+                                <span class="small fw-semibold text-light">De 11 a 50 colaboradores</span>
+                            </label>
+                            <label class="d-flex align-items-center gap-3 p-3 rounded-4 bg-dark bg-opacity-25 border border-secondary border-opacity-50 cursor-pointer label-quiz">
+                                <input type="radio" name="p5" value="grande" class="form-check-input" style="background-color: transparent; border-color: var(--brand-teal-light);">
+                                <span class="small fw-semibold text-light">Más de 51 colaboradores</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Paso de Captura de Leads -->
+                    <div class="quiz-step d-none" data-step="6">
+                        <div class="text-center mb-4">
+                            <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 70px; height: 70px; background-color: rgba(18, 158, 133, 0.15); color: var(--brand-teal-light);">
+                                <i class="fa-solid fa-envelope-open-text fs-2"></i>
+                            </div>
+                            <h3 class="h4 fw-bold">¡Test Completado con Éxito!</h3>
+                            <p class="small text-muted mb-0">Introduce tus datos de contacto corporativos para desbloquear de inmediato tu Reporte de Riesgo Personalizado con recomendaciones.</p>
+                        </div>
+                        
+                        <div class="mx-auto" style="max-width: 420px;">
+                            <div class="mb-3">
+                                <label class="form-label small text-uppercase tracking-wider fw-bold text-light mb-1">Nombre Completo</label>
+                                <input type="text" id="lead-name" required placeholder="Ej: Carlos Mendoza" class="form-control p-3 bg-dark text-white border-secondary" style="border-radius: 12px;">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label small text-uppercase tracking-wider fw-bold text-light mb-1">Correo Electrónico Corporativo</label>
+                                <input type="email" id="lead-email" required placeholder="Ej: direccion@empresa.com" class="form-control p-3 bg-dark text-white border-secondary" style="border-radius: 12px;">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label small text-uppercase tracking-wider fw-bold text-light mb-1">WhatsApp de Contacto (con Código)</label>
+                                <input type="tel" id="lead-phone" required placeholder="Ej: +58 414 1234567" class="form-control p-3 bg-dark text-white border-secondary" style="border-radius: 12px;">
+                            </div>
+                            
+                            <div class="d-flex align-items-start gap-2 pt-2">
+                                <input type="checkbox" required id="privacy-check" class="form-check-input mt-1" style="background-color: transparent; border-color: var(--brand-teal-light);">
+                                <label for="privacy-check" class="text-muted leading-snug" style="font-size: 10px;">
+                                    Acepto compartir estos datos bajo estricta política de confidencialidad para recibir el informe y ofertas de servicios de Avanti Consultores.
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Controles de Navegación del Formulario -->
+                    <div class="mt-4 pt-4 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center" id="quiz-navigation">
+                        <button type="button" id="prev-btn" onclick="navigateStep(-1)" class="btn btn-link text-decoration-none text-muted fw-bold d-flex align-items-center gap-1 opacity-0 pointer-events-none" style="font-size: 0.85rem;">
+                            <i class="fa-solid fa-arrow-left"></i> Anterior
+                        </button>
+                        
+                        <button type="button" id="next-btn" onclick="navigateStep(1)" class="btn px-4 py-2.5 rounded-3 fw-bold uppercase tracking-wider" style="font-size: 0.8rem; background-color: var(--brand-teal-light); color: var(--brand-white);">
+                            Siguiente <i class="fa-solid fa-arrow-right ms-1"></i>
+                        </button>
+                        
+                        <button type="submit" id="submit-btn" class="btn btn-brand-orange px-4 py-3 rounded-3 d-none fw-bold uppercase tracking-wider glow-orange">
+                            Obtener mi Reporte de Riesgo Gratis <i class="fa-solid fa-chart-line ms-1"></i>
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Reporte Dinámico de Resultados (Oculto inicialmente) -->
+                <div id="quiz-result-container" class="d-none text-center py-3">
+                    <div id="risk-badge" class="d-inline-flex align-items-center gap-2 px-4 py-2 rounded-pill small fw-bold text-uppercase mb-3">
+                        <!-- Se llena dinámicamente -->
+                    </div>
+                    <h3 class="h3 fw-bold mb-3 text-white" id="risk-title">
+                        Evaluando tus respuestas...
+                    </h3>
+                    <p class="small text-muted mb-4 max-w-xl mx-auto" id="risk-description">
+                        <!-- Se llena dinámicamente -->
+                    </p>
+                    
+                    <div class="p-4 bg-dark bg-opacity-20 rounded-4 border border-secondary border-opacity-50 text-start mx-auto mb-4" style="max-width: 580px;">
+                        <span class="small text-uppercase tracking-widest fw-bold d-block mb-3" style="color: var(--brand-teal-light) !important;">Siguientes pasos recomendados:</span>
+                        <ul class="small space-y-2 text-light text-opacity-90 ps-3" id="risk-recommendations" style="list-style-type: none;">
+                            <!-- Se llena dinámicamente -->
+                        </ul>
+                    </div>
+
+                    <div class="pt-3 d-flex flex-column flex-sm-row gap-3 justify-content-center">
+                        <button onclick="openBookingModal()" class="btn btn-brand-orange px-4 py-3 rounded-3 glow-orange">
+                            Agendar Diagnóstico Gratuito para corregir riesgos
+                        </button>
+                        <button onclick="resetQuiz()" class="btn btn-link text-decoration-none text-muted fw-bold text-xs" style="font-size: 0.8rem;">
+                            Reiniciar Test
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 7. Transparencia y Modelo de Precios (Diferenciador de Mercado) -->
+    <section id="precios" class="py-5 bg-white">
+        <div class="container py-4">
+            <div class="text-center max-w-2xl mx-auto mb-5">
+                <span class="text-uppercase tracking-widest fw-extrabold mb-2 d-block" style="font-size: 11px; color: var(--brand-orange);">Estructura Transparente</span>
+                <h2 class="fw-black tracking-tight display-6 mb-3" style="color: var(--brand-navy) !important;">
+                    Inversión clara y predecible, sin sorpresas de última hora
+                </h2>
+                <p class="leading-relaxed max-w-xl mx-auto" style="font-weight: 500; color: var(--brand-graymedium);">
+                    A diferencia del mercado convencional, creemos en la transparencia absoluta de tarifas. Aquí tienes un desglose de cómo estructuramos nuestros modelos de cobros.
+                </p>
+            </div>
+            
+            <div class="row g-4 justify-content-center">
+                <!-- Modelo de Precios 1 -->
+                <div class="col-lg-5">
+                    <div class="bg-brand-gray p-4 p-md-5 rounded-4 border border-light h-100 d-flex flex-column justify-content-between position-relative overflow-hidden service-card">
+                        <div>
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <span class="small fw-extrabold text-uppercase tracking-wider px-3 py-1.5 rounded-pill" style="background-color: rgba(18, 158, 133, 0.1); color: var(--brand-teal-light);">Recurrente</span>
+                                <i class="fa-solid fa-users fs-3" style="color: var(--brand-teal-light) !important;"></i>
+                            </div>
+                            <h3 class="h4 fw-extrabold text-dark mb-3">Outsourcing de Nómina Express</h3>
+                            <p class="small text-muted mb-4" style="line-height: 1.6;">
+                                Esquema de cobro mensual de carácter <strong>altamente escalable</strong> adaptado de forma directa al volumen real de colaboradores activos en tu nómina.
+                            </p>
+                            <ul class="small fw-bold text-dark ps-0 mb-4" style="list-style-type: none;">
+                                <li class="mb-2 d-flex align-items-center gap-2"><i class="fa-solid fa-check text-success" style="color: var(--brand-teal-light) !important;"></i> Paga solo por lo que usas (Colaboradores activos).</li>
+                                <li class="mb-2 d-flex align-items-center gap-2"><i class="fa-solid fa-check text-success" style="color: var(--brand-teal-light) !important;"></i> Integración de cálculos mixtos (Divisas y Bolívares).</li>
+                                <li class="mb-2 d-flex align-items-center gap-2"><i class="fa-solid fa-check text-success" style="color: var(--brand-teal-light) !important;"></i> Emisión puntual de recibos individuales y reportes.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <button onclick="openBookingModal()" class="btn btn-brand-navy w-100 py-3 rounded-3 d-flex align-items-center justify-content-center gap-2">
+                                Cotizar Mi Nómina <i class="fa-solid fa-calculator"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Modelo de Precios 2 -->
+                <div class="col-lg-5">
+                    <div class="bg-brand-gray p-4 p-md-5 rounded-4 border border-light h-100 d-flex flex-column justify-content-between position-relative overflow-hidden service-card">
+                        <div>
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <span class="small fw-extrabold text-uppercase tracking-wider px-3 py-1.5 rounded-pill" style="background-color: rgba(245, 130, 32, 0.1); color: var(--brand-orange);">Fijo o Igualas</span>
+                                <i class="fa-solid fa-file-shield fs-3" style="color: var(--brand-orange) !important;"></i>
+                            </div>
+                            <h3 class="h4 fw-extrabold text-dark mb-3">Trámites y Solvencias Parafiscales</h3>
+                            <p class="small text-muted mb-4" style="line-height: 1.6;">
+                                Mantenimiento preventivo bajo tarifas planas estructuradas mediante <strong>igualas mensuales competitivas</strong> para asegurar solvencias ante el IVSS, BANAVIH, INCES.
+                            </p>
+                            <ul class="small fw-bold text-dark ps-0 mb-4" style="list-style-type: none;">
+                                <li class="mb-2 d-flex align-items-center gap-2"><i class="fa-solid fa-check" style="color: var(--brand-orange) !important;"></i> Tarifas mensuales ajustadas al tamaño corporativo.</li>
+                                <li class="mb-2 d-flex align-items-center gap-2"><i class="fa-solid fa-check" style="color: var(--brand-orange) !important;"></i> Soporte garantizado para auditorías patronales.</li>
+                                <li class="mb-2 d-flex align-items-center gap-2"><i class="fa-solid fa-check" style="color: var(--brand-orange) !important;"></i> Gestiones ante portales del gobierno (TIUNA, etc.).</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <button onclick="openBookingModal()" class="btn btn-brand-navy w-100 py-3 rounded-3 d-flex align-items-center justify-content-center gap-2">
+                                Solicitar Tarifa de Igualas <i class="fa-solid fa-briefcase"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Caja de Llamada de Acción Específica de Cotización -->
+            <div class="bg-brand-navy-dark text-white p-4 p-md-5 rounded-5 text-center max-w-3xl mx-auto mt-5 border border-secondary border-opacity-25 shadow service-card" style="max-width: 820px; background-color: var(--brand-navy) !important;">
+                <h3 class="h3 fw-extrabold mb-3">Calcula tu presupuesto estimado con un consultor experto</h3>
+                <p class="small text-light text-opacity-75 mb-4 max-w-xl mx-auto">
+                    Nuestros especialistas evalúan el estado de tus cuentas patronales de manera inicial y diseñan una propuesta de servicios a la medida exacta de tu presupuesto.
+                </p>
+                <button onclick="openBookingModal()" class="btn btn-brand-orange px-4 py-3 rounded-3 animate-pulse-soft inline-flex align-items-center gap-2">
+                    <i class="fa-solid fa-file-signature"></i> Solicitar Presupuesto Rápido
+                </button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 8. Prueba Social (Casos de éxito y testimonios con números reales) -->
+    <section class="py-5 bg-brand-gray">
+        <div class="container py-4">
+            <div class="text-center max-w-2xl mx-auto mb-5">
+                <span class="text-uppercase tracking-widest fw-extrabold mb-2 d-block" style="font-size: 11px; color: var(--brand-teal-light);">Casos de Éxito Reales</span>
+                <h2 class="fw-black tracking-tight display-6 mb-3" style="color: var(--brand-navy) !important;">
+                    Empresas que ya duermen tranquilas
+                </h2>
+                <p class="small text-muted" style="font-weight: 500;">
+                    Descubre el impacto real de contar con una estructura de cumplimiento rigurosa de la mano de nuestros profesionales.
+                </p>
+            </div>
+
+            <!-- Grid de Testimonios -->
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="bg-white p-4 p-md-5 rounded-5 border border-light shadow position-relative">
+                        <!-- Icono decorativo de Comillas -->
+                        <span class="position-absolute opacity-10 font-serif leading-none select-none" style="top: -20px; left: 10px; font-size: 9rem; color: var(--brand-teal-light) !important;">“</span>
+                        
+                        <div class="position-relative space-y-4" style="z-index: 2;">
+                            <div class="d-flex gap-1 mb-3" style="color: var(--brand-orange) !important;">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            
+                            <p class="lead fw-semibold fst-italic text-dark mb-4" style="font-size: 1.05rem; line-height: 1.7; color: var(--brand-navy);">
+                                "Estábamos abrumados con los cálculos de las prestaciones indexadas de un grupo de trabajadores que egresaban. El equipo de Avanti Consultores recalculó todo en tiempo récord, preparó los finiquitos y nos acompañó en la firma en la Inspectoría del Trabajo. Nos ahorraron un conflicto legal sumamente costoso."
+                            </p>
+                            
+                            <div class="d-flex align-items-center gap-3 pt-3 border-top border-light-subtle">
+                                <div class="rounded-circle text-white d-flex align-items-center justify-content-center fw-bold text-uppercase" style="width: 48px; height: 48px; font-size: 0.95rem; background-color: var(--brand-navy) !important;">
+                                    CM
+                                </div>
+                                <div>
+                                    <h4 class="h6 fw-bold text-dark mb-0">Ing. Carlos Mendoza</h4>
+                                    <p class="small text-muted mb-0" style="font-size: 11px;">Director General | Constructora Menorca, C.A.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Estadísticas Clave de Conversión -->
+            <div class="row g-4 mt-5 pt-4 border-top border-light text-center max-w-4xl mx-auto">
+                <div class="col-6 col-md-3">
+                    <span class="display-5 fw-black block d-block mb-1" style="font-weight: 900; color: var(--brand-navy) !important;">+100</span>
+                    <p class="small text-muted text-uppercase fw-bold tracking-wider mb-0" style="font-size: 10px;">Empresas Asesoradas</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <span class="display-5 fw-black block d-block mb-1" style="font-weight: 900; color: var(--brand-navy) !important;">0</span>
+                    <p class="small text-muted text-uppercase fw-bold tracking-wider mb-0" style="font-size: 10px;">Multas Recibidas</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <span class="display-5 fw-black block d-block mb-1" style="font-weight: 900; color: var(--brand-navy) !important;">99.8%</span>
+                    <p class="small text-muted text-uppercase fw-bold tracking-wider mb-0" style="font-size: 10px;">Precisión de Cálculos</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <span class="display-5 fw-black block d-block mb-1" style="font-weight: 900; color: var(--brand-navy) !important;">24/7</span>
+                    <p class="small text-muted text-uppercase fw-bold tracking-wider mb-0" style="font-size: 10px;">Soporte de Emergencia</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 9. Autoridad y Respaldo (¿Por qué elegirnos? Garantía de Confidencialidad) -->
+    <section class="py-5 bg-white">
+        <div class="container py-4">
+            <div class="row align-items-center gy-5">
+                
+                <!-- Columna Izquierda -->
+                <div class="col-lg-6">
+                    <div class="d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill mb-3" style="background-color: rgba(16, 185, 129, 0.1); color: var(--brand-emerald); font-weight: 700; font-size: 0.8rem;">
+                        <i class="fa-solid fa-shield-halved"></i> Seguridad Garantizada
+                    </div>
+                    
+                    <h2 class="fw-black tracking-tight display-6 mb-3" style="color: var(--brand-navy) !important;">
+                        Por qué las medianas y grandes empresas confían su blindaje legal a Avanti
+                    </h2>
+                    
+                    <p class="lead mb-4" style="font-size: 1rem; line-height: 1.6; color: var(--brand-graymedium);">
+                        Entendemos que la información salarial y los datos de tu capital humano son activos estratégicos de máxima discreción. Basamos nuestro servicio en pilares sólidos de responsabilidad corporativa.
+                    </p>
+                    
+                    <!-- Lista de Valores -->
+                    <div class="d-flex flex-column gap-3">
+                        <div class="d-flex align-items-start gap-3">
+                            <div class="rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 32px; height: 32px; background-color: rgba(18, 158, 133, 0.1); color: var(--brand-teal-light) !important;">
+                                <i class="fa-solid fa-lock" style="font-size: 0.85rem;"></i>
+                            </div>
+                            <div>
+                                <h4 class="h6 fw-bold text-dark mb-1">Acuerdo de Confidencialidad Obligatorio (NDA)</h4>
+                                <p class="small text-muted mb-0">Firmamos un acuerdo legalmente vinculante antes de procesar o recibir cualquier base de datos laboral o de nómina.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="d-flex align-items-start gap-3">
+                            <div class="rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 32px; height: 32px; background-color: rgba(18, 158, 133, 0.1); color: var(--brand-teal-light) !important;">
+                                <i class="fa-solid fa-server" style="font-size: 0.85rem;"></i>
+                            </div>
+                            <div>
+                                <h4 class="h6 fw-bold text-dark mb-1">Servidores Cifrados y Resguardados</h4>
+                                <p class="small text-muted mb-0">Toda tu documentación está respaldada con cifrado robusto para impedir cualquier tipo de filtración o pérdida.</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-start gap-3">
+                            <div class="rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 32px; height: 32px; background-color: rgba(18, 158, 133, 0.1); color: var(--brand-teal-light) !important;">
+                                <i class="fa-solid fa-users-gear" style="font-size: 0.85rem;"></i>
+                            </div>
+                            <div>
+                                <h4 class="h6 fw-bold text-dark mb-1">Garantía de Precisión Sin Costos Extra</h4>
+                                <p class="small text-muted mb-0">Si surgiera alguna inconsistencia debido a un cálculo de nuestro equipo, asumimos la corrección inmediata a costo cero.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Columna Derecha -->
+                <div class="col-lg-6">
+                    <div class="text-white p-4 p-md-5 rounded-5 shadow-lg position-relative overflow-hidden" style="background-color: var(--brand-navy) !important;">
+                        <div class="position-absolute rounded-circle filter blur-3xl" style="top: 0; right: 0; width: 180px; height: 180px; background-color: rgba(18, 158, 133, 0.1);"></div>
+                        
+                        <div class="position-relative space-y-4" style="z-index: 2;">
+                            <span class="small fw-bold text-uppercase tracking-widest d-block mb-2" style="color: var(--brand-orange) !important;">Soporte Incondicional</span>
+                            <h3 class="h3 fw-bold mb-3">Respuesta Inmediata Frente a Inspecciones Laborales</h3>
+                            <p class="small text-light text-opacity-80 mb-4" style="line-height: 1.6;">
+                                Si un fiscalizador o inspector se presenta en las oficinas de tu compañía de manera imprevista, nuestro equipo te asiste telefónicamente al instante para recomendarte qué pasos dar y proteger la integridad corporativa.
+                            </p>
+                            
+                            <div class="bg-dark bg-opacity-20 p-4 rounded-4 border border-secondary border-opacity-25" style="background-color: rgba(15, 23, 42, 0.4) !important;">
+                                <h4 class="small fw-bold text-uppercase tracking-wider mb-2" style="color: var(--brand-teal-light) !important;">Disponibilidad en Venezuela</h4>
+                                <p class="small text-light text-opacity-95 mb-0">
+                                    Atendemos de forma directa y presencial en la Gran Caracas, y ofrecemos cobertura remota para empresas en las principales ciudades de todo el territorio nacional.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 10. Preguntas Frecuentes (FAQ derrumba-objeciones) -->
+    <section class="py-5 bg-brand-gray">
+        <div class="container py-4">
+            <div class="text-center max-w-2xl mx-auto mb-5">
+                <span class="text-uppercase tracking-widest fw-extrabold mb-2 d-block" style="font-size: 11px; color: var(--brand-teal-light);">Centro de Respuestas</span>
+                <h2 class="fw-black tracking-tight display-6 mb-3" style="color: var(--brand-navy) !important;">
+                    Preguntas Frecuentes
+                </h2>
+                <p class="small text-muted max-w-xl mx-auto">
+                    Esclarece de forma inmediata tus inquietudes técnicas sobre el cumplimiento de las normativas vigentes en Venezuela.
+                </p>
+            </div>
+            
+            <div class="mx-auto" style="max-width: 820px;">
+                <div class="accordion accordion-flush d-flex flex-column gap-3" id="faqAccordion">
+                    
+                    <!-- FAQ 1 -->
+                    <div class="accordion-item bg-white border border-light rounded-4 overflow-hidden shadow-sm">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold text-dark px-4 py-3" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne" style="font-size: 0.95rem;">
+                                ¿Cómo garantizan la confidencialidad de la información de mis empleados?
+                            </button>
+                        </h2>
+                        <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body px-4 pb-4 pt-2 text-muted" style="font-size: 0.85rem; line-height: 1.6;">
+                                Firmamos un Acuerdo de Confidencialidad (NDA) vinculante antes de recibir cualquier tipo de datos para tu protección legal. Almacenamos toda la información de forma cifrada bajo estrictos protocolos de ciberseguridad.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 2 -->
+                    <div class="accordion-item bg-white border border-light rounded-4 overflow-hidden shadow-sm">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold text-dark px-4 py-3" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo" style="font-size: 0.95rem;">
+                                ¿Atienden contingencias o gestiones fuera de la ciudad de Caracas?
+                            </button>
+                        </h2>
+                        <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body px-4 pb-4 pt-2 text-muted" style="font-size: 0.85rem; line-height: 1.6;">
+                                Sí, ofrecemos asesoría remota para toda Venezuela y contamos con aliados estratégicos para realizar trámites presenciales de ser requeridos en las principales ciudades del país.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 3 -->
+                    <div class="accordion-item bg-white border border-light rounded-4 overflow-hidden shadow-sm">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold text-dark px-4 py-3" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree" style="font-size: 0.95rem;">
+                                ¿Cómo manejan el cálculo de nómina si pago bonos o salarios en divisas?
+                            </button>
+                        </h2>
+                        <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body px-4 pb-4 pt-2 text-muted" style="font-size: 0.85rem; line-height: 1.6;">
+                                Estructuramos de forma metódica tus recibos bajo las modalidades legales vigentes en el país, asegurando que los conceptos salariales y no salariales queden correctamente diferenciados. De esta forma, evitamos contingencias imprevistas en los cálculos definitivos de tus prestaciones de la LOTTT.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 4 -->
+                    <div class="accordion-item bg-white border border-light rounded-4 overflow-hidden shadow-sm">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold text-dark px-4 py-3" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFour" aria-expanded="false" aria-controls="flush-collapseFour" style="font-size: 0.95rem;">
+                                ¿Qué pasa si hay un error en los cálculos que ustedes realizan de nómina?
+                            </button>
+                        </h2>
+                        <div id="flush-collapseFour" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body px-4 pb-4 pt-2 text-muted" style="font-size: 0.85rem; line-height: 1.6;">
+                                Contamos con una estricta garantía de precisión legal. Si se genera alguna inconsistencia por un error de cálculo de nuestra parte, nos encargamos de solventarlo y realizar la corrección inmediata de forma transparente sin que tu empresa incurra en ningún costo extra.
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 11. Footer Técnico (Privacidad, Descargo Legal y Redes) -->
+    <footer class="bg-brand-navy-dark text-muted py-5 border-top border-secondary border-opacity-25" style="background-color: var(--brand-navy);">
+        <div class="container">
+            <div class="row gy-5 mb-5">
+                <!-- Columna 1 -->
+                <div class="col-lg-6 space-y-3">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <img src="J-41262448-2-removebg-preview.png" 
+                             alt="Avanti Consultores C.A. Logo" 
+                             class="img-fluid bg-white p-2 rounded-3" 
+                             style="max-height: 48px; width: auto;"
+                             onerror="this.onerror=null; this.src='https://placehold.co/150x48/ffffff/083241?text=Avanti';">
+                    </div>
+                    <p class="small text-light text-opacity-75 max-w-sm mb-4" style="line-height: 1.6;">
+                        Consultora especializada en gestión laboral, outsourcing de nómina express y auditoría preventiva de cumplimiento legal ante organismos del Estado en Venezuela.
+                    </p>
+                    
+                    <!-- Redes Sociales Oficiales -->
+                    <div class="d-flex items-center gap-3">
+                        <a href="https://instagram.com/avanticonsultores.ca" target="_blank" class="rounded-circle d-flex align-items-center justify-content-center text-white" style="width: 38px; height: 38px; background-color: rgba(255, 255, 255, 0.1); transition: all 0.3s;" onmouseover="this.style.backgroundColor='var(--brand-teal-light)'" onmouseout="this.style.backgroundColor='rgba(255, 255, 255, 0.1)'">
+                            <i class="fa-brands fa-instagram fs-5"></i>
+                        </a>
+                        <a href="https://wa.me/58415434443" target="_blank" class="rounded-circle d-flex align-items-center justify-content-center text-white" style="width: 38px; height: 38px; background-color: rgba(255, 255, 255, 0.1); transition: all 0.3s;" onmouseover="this.style.backgroundColor='var(--brand-orange)'" onmouseout="this.style.backgroundColor='rgba(255, 255, 255, 0.1)'">
+                            <i class="fa-brands fa-whatsapp fs-5"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Columna 2 -->
+                <div class="col-sm-6 col-lg-3">
+                    <h4 class="small fw-bold text-white text-uppercase tracking-wider mb-3">Enlaces Útiles</h4>
+                    <ul class="list-unstyled space-y-2 text-xs" style="font-size: 0.8rem;">
+                        <li class="mb-2"><a href="#test-express" class="text-light text-opacity-75 text-decoration-none hover-white" style="transition: color 0.3s;">Test Express de Riesgo</a></li>
+                        <li class="mb-2"><a href="#servicios" class="text-light text-opacity-75 text-decoration-none hover-white" style="transition: color 0.3s;">Servicios Modulares</a></li>
+                        <li class="mb-2"><a href="#precios" class="text-light text-opacity-75 text-decoration-none hover-white" style="transition: color 0.3s;">Modelo de Precios</a></li>
+                        <li class="mb-2"><button onclick="openBookingModal()" class="text-light text-opacity-75 text-decoration-none bg-transparent border-0 p-0 text-start" style="transition: color 0.3s;">Agendar Diagnóstico Gratuito</button></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3 -->
+                <div class="col-sm-6 col-lg-3">
+                    <h4 class="small fw-bold text-white text-uppercase tracking-wider mb-3">Contacto Directo</h4>
+                    <ul class="list-unstyled space-y-2 text-xs" style="font-size: 0.8rem;">
+                        <li class="mb-2 d-flex align-items-center gap-2 text-light text-opacity-75"><i class="fa-solid fa-phone" style="color: var(--brand-teal-light);"></i> +58 415 4344430</li>
+                        <li class="mb-2 d-flex align-items-center gap-2 text-light text-opacity-75"><i class="fa-solid fa-envelope" style="color: var(--brand-teal-light);"></i> contacto@avanticonsultores.ca</li>
+                        <li class="mb-2 d-flex align-items-center gap-2 text-light text-opacity-75"><i class="fa-solid fa-location-dot" style="color: var(--brand-teal-light);"></i> Caracas, Venezuela</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-top border-secondary border-opacity-25 pt-4 d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 text-xs" style="font-size: 0.75rem;">
+                <p class="mb-0 text-light text-opacity-50">&copy; 2026 Avanti Consultores, C.A. RIF: J-41262448-2. Todos los derechos reservados.</p>
+                <div class="d-flex gap-3">
+                    <a href="#" class="text-light text-opacity-50 text-decoration-none" style="transition: color 0.3s;">Política de Privacidad</a>
+                    <a href="#" class="text-light text-opacity-50 text-decoration-none" style="transition: color 0.3s;">Términos del Servicio</a>
+                    <a href="#" class="text-light text-opacity-50 text-decoration-none" style="transition: color 0.3s;">Descargo Legal LOTTT</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- GLOBOS FLOTANTES DE COMUNICACIÓN DIRECTA (WhatsApp e Instagram con animación de flotación premium) -->
+    <div class="position-fixed d-flex flex-column gap-3" style="bottom: 24px; right: 24px; z-index: 99;">
+        <!-- Instagram Globo -->
+        <a href="https://instagram.com/avanticonsultores.ca" 
+           target="_blank" 
+           class="rounded-circle text-white d-flex align-items-center justify-content-center shadow-lg position-relative group animate-float"
+           style="width: 48px; height: 48px; background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); transition: transform 0.3s;"
+           onmouseover="this.style.transform='scale(1.15)'" onmouseout="this.style.transform='scale(1)'"
+           title="Síguenos en Instagram">
+            <i class="fa-brands fa-instagram fs-4"></i>
+        </a>
+        
+        <!-- WhatsApp Globo -->
+        <a href="https://wa.me/58415434443?text=Hola%20Avanti%20Consultores,%20quisiera%20solicitar%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20n%C3%B3mina%20y%20asesor%C3%ADa%20laboral." 
+           target="_blank" 
+           class="rounded-circle text-white d-flex align-items-center justify-content-center shadow-lg position-relative group animate-float-delayed"
+           style="width: 56px; height: 56px; background-color: #25d366; transition: transform 0.3s;"
+           onmouseover="this.style.transform='scale(1.15)'" onmouseout="this.style.transform='scale(1)'"
+           title="Escríbenos por WhatsApp">
+            <span class="position-absolute translate-middle-y rounded-circle bg-warning d-flex align-items-center justify-content-center text-white" style="top: 0px; right: 0px; width: 14px; height: 14px; background-color: var(--brand-orange) !important;">
+                <span class="spinner-grow spinner-grow-sm text-light position-absolute" style="width:14px; height:14px; background-color: var(--brand-orange);"></span>
+            </span>
+            <i class="fa-brands fa-whatsapp fs-3"></i>
+        </a>
+    </div>
+
+
+    <!-- MODAL DE RESERVA DE CITAS INTERACTIVO (Estilo Calendly Emulado con alta UX) -->
+    <div id="booking-modal" class="position-fixed top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center p-3 d-none" style="background-color: rgba(8, 50, 65, 0.85); backdrop-filter: blur(8px); z-index: 1050;">
+        <div class="bg-white rounded-5 max-w-md w-100 overflow-hidden shadow-lg position-relative" style="max-width: 500px; border: 1px solid rgba(15, 23, 42, 0.05);">
+            
+            <!-- Botón de Cierre -->
+            <button onclick="closeBookingModal()" class="btn btn-link position-absolute text-muted p-2 rounded-circle hover-bg-light" style="top: 15px; right: 15px; z-index: 10;">
+                <i class="fa-solid fa-xmark fs-4"></i>
+            </button>
+            
+            <!-- Encabezado Modal -->
+            <div class="text-white p-4" style="background-color: var(--brand-navy) !important;">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                    <span class="small fw-extrabold text-uppercase tracking-wider px-2 py-1 rounded" style="background-color: rgba(245, 130, 32, 0.2); color: var(--brand-orange);">Gratuito</span>
+                    <span class="small text-light text-opacity-75"><i class="fa-solid fa-clock"></i> Sesión de 15 Minutos</span>
+                </div>
+                <h3 class="h4 fw-bold mb-1">Diagnóstico Laboral Express</h3>
+                <p class="small text-light text-opacity-75 mb-0">Analiza las brechas de tu empresa frente a la LOTTT de forma confidencial con un socio fundador.</p>
+            </div>
+            
+            <!-- Contenedor de Formularios Internos -->
+            <div class="p-4 overflow-y-auto no-scrollbar" style="max-height: 60vh;">
+                
+                <!-- Formulario de Agendamiento -->
+                <form id="booking-internal-form" onsubmit="handleBookingSubmit(event)" class="d-flex flex-column gap-3">
+                    <div>
+                        <label class="form-label small fw-bold text-uppercase tracking-wider text-dark mb-1">Nombre del Directivo / Gerente</label>
+                        <input type="text" id="book-name" required placeholder="Ej: Carlos Mendoza" class="form-control p-3 border border-secondary border-opacity-25 rounded-3 text-sm">
+                    </div>
+                    
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <label class="form-label small fw-bold text-uppercase tracking-wider text-dark mb-1">Empresa</label>
+                            <input type="text" id="book-company" required placeholder="Ej: Constructora Menorca" class="form-control p-3 border border-secondary border-opacity-25 rounded-3 text-sm">
+                        </div>
+                        <div class="col-sm-6">
+                            <label class="form-label small fw-bold text-uppercase tracking-wider text-dark mb-1">WhatsApp de Contacto</label>
+                            <input type="tel" id="book-phone" required placeholder="Ej: +58 414 1234567" class="form-control p-3 border border-secondary border-opacity-25 rounded-3 text-sm">
+                        </div>
+                    </div>
+                    
+                    <!-- Simulador de Selección de Fecha y Hora -->
+                    <div>
+                        <label class="form-label small fw-bold text-uppercase tracking-wider text-dark mb-2">Selecciona un Horario Disponible</label>
+                        <div class="row g-2 mb-1">
+                            <div class="col-6">
+                                <input type="date" id="book-date" required class="form-control p-3 border border-secondary border-opacity-25 rounded-3 text-xs fw-bold text-dark">
+                            </div>
+                            <div class="col-6">
+                                <select id="book-time" required class="form-select p-3 border border-secondary border-opacity-25 rounded-3 text-xs fw-bold text-dark">
+                                    <option value="">Selecciona hora</option>
+                                    <option value="09:00 AM">09:00 AM (Vía Zoom)</option>
+                                    <option value="11:00 AM">11:00 AM (Vía Zoom)</option>
+                                    <option value="02:30 PM">02:30 PM (Vía Google Meet)</option>
+                                    <option value="04:00 PM">04:00 PM (Vía Google Meet)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-brand-orange w-100 py-3 rounded-3 glow-orange text-uppercase tracking-wider fw-bold">
+                        Confirmar Mi Diagnóstico Gratuito <i class="fa-solid fa-circle-check ms-1"></i>
+                    </button>
+                </form>
+
+                <!-- Pantalla de Reserva Exitosa (Oculta por defecto) -->
+                <div id="booking-success" class="d-none text-center py-4 space-y-4">
+                    <div class="rounded-circle d-flex align-items-center justify-content-center text-success mx-auto mb-3" style="width: 70px; height: 70px; background-color: #f0fdf4;">
+                        <i class="fa-solid fa-circle-check fs-1" style="color: var(--brand-teal-light);"></i>
+                    </div>
+                    <h4 class="h5 fw-bold text-dark mb-2">¡Cita Reservada Exitosamente!</h4>
+                    <p class="small text-muted max-w-sm mx-auto leading-relaxed mb-4">
+                        Hemos agendado tu cita de diagnóstico para el día <strong id="selected-date-str" class="text-dark">--/--/----</strong> a las <strong id="selected-time-str" class="text-dark">--:--</strong>. 
+                        En breve recibirás un mensaje de WhatsApp corporativo directo para coordinar y enviarte el enlace de videoconferencia.
+                    </p>
+                    <button onclick="closeBookingModal()" class="btn btn-brand-navy px-4 py-2.5 rounded-3 text-xs">
+                        Entendido
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- NOTIFICACIONES CUSTOM TOAST PARA EVITAR EL USO DE ALERT() -->
+    <div id="toast-notification" class="position-fixed top-0 end-0 p-3" style="z-index: 1060; margin-top: 80px;">
+        <div class="toast align-items-center text-white bg-dark border-0 rounded-4 shadow-lg" role="alert" aria-live="assertive" aria-atomic="true" id="liveToast">
+            <div class="d-flex">
+                <div class="toast-body d-flex align-items-center gap-2 small fw-bold">
+                    <i class="fa-solid fa-bell" style="color: var(--brand-orange) !important;"></i>
+                    <span id="toast-message">Notificación</span>
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Bootstrap 5 Bundle JS CDN (Corregido y optimizado sin rutas redundantes) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        /* Variables de Estado del Quiz de Cumplimiento */
+        let currentStep = 1;
+        const totalSteps = 6; // 5 Preguntas + 1 Captura de Lead
+
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const themeIcon = themeToggleBtn.querySelector('i');
+
+        // Función para aplicar el tema de acuerdo con el estado guardado
+        function initTheme() {
+            if (localStorage.getItem('theme') === 'dark') {
+                document.body.classList.add('dark-mode');
+                themeIcon.classList.replace('fa-moon', 'fa-sun');
+            } else {
+                document.body.classList.remove('dark-mode');
+                themeIcon.classList.replace('fa-sun', 'fa-moon');
+            }
+        }
+
+        themeToggleBtn.addEventListener('click', () => {
+            // Activar rotación animada
+            themeIcon.classList.add('theme-toggle-spin');
+            setTimeout(() => {
+                themeIcon.classList.remove('theme-toggle-spin');
+            }, 500);
+
+            document.body.classList.toggle('dark-mode');
+            if (document.body.classList.contains('dark-mode')) {
+                localStorage.setItem('theme', 'dark');
+                themeIcon.classList.replace('fa-moon', 'fa-sun');
+                showToast("Modo oscuro activado.");
+            } else {
+                localStorage.setItem('theme', 'light');
+                themeIcon.classList.replace('fa-sun', 'fa-moon');
+                showToast("Modo claro activado.");
+            }
+        });
+
+        function updateQuizUI() {
+            // Actualizar todos los pasos de visualización
+            document.querySelectorAll('.quiz-step').forEach(step => {
+                step.classList.add('d-none');
+            });
+            
+            const activeStep = document.querySelector(`.quiz-step[data-step="${currentStep}"]`);
+            if (activeStep) {
+                activeStep.classList.remove('d-none');
+            }
+            
+            // Actualizar barra de progreso si estamos en los pasos de preguntas
+            const progressContainer = document.getElementById('quiz-progress-container');
+            const quizNav = document.getElementById('quiz-navigation');
+            
+            if (currentStep <= 5) {
+                progressContainer.classList.remove('d-none');
+                quizNav.classList.remove('d-none');
+                
+                const percent = (currentStep / 5) * 100;
+                document.getElementById('quiz-percent').innerText = `${percent}% completado`;
+                document.getElementById('quiz-progress-bar').style.width = `${percent}%`;
+                document.getElementById('current-step-num').innerText = currentStep;
+                
+                // Mostrar/Ocultar botón de retroceso
+                const prevBtn = document.getElementById('prev-btn');
+                if (currentStep > 1) {
+                    prevBtn.classList.remove('opacity-0', 'pointer-events-none');
+                } else {
+                    prevBtn.classList.add('opacity-0', 'pointer-events-none');
+                }
+                
+                // Asegurar controles correctos de siguiente vs enviar
+                document.getElementById('next-btn').classList.remove('d-none');
+                document.getElementById('submit-btn').classList.add('d-none');
+            } else if (currentStep === 6) {
+                // Paso de Captura de Lead
+                progressContainer.classList.add('d-none');
+                document.getElementById('next-btn').classList.add('d-none');
+                document.getElementById('submit-btn').classList.remove('d-none');
+                document.getElementById('prev-btn').classList.remove('opacity-0', 'pointer-events-none');
+            } else {
+                // Resultados visibles
+                progressContainer.classList.add('d-none');
+                quizNav.classList.add('d-none');
+            }
+        }
+
+        function navigateStep(direction) {
+            // Validación de campo obligatorio por paso
+            if (direction === 1) {
+                const currentFormStep = document.querySelector(`.quiz-step[data-step="${currentStep}"]`);
+                const inputs = currentFormStep.querySelectorAll('input[type="radio"]');
+                if (inputs.length > 0) {
+                    let answered = false;
+                    inputs.forEach(input => {
+                        if (input.checked) answered = true;
+                    });
+                    if (!answered) {
+                        showToast("Por favor selecciona una opción para continuar.");
+                        return;
+                    }
+                }
+            }
+            
+            currentStep += direction;
+            if (currentStep < 1) currentStep = 1;
+            if (currentStep > totalSteps) currentStep = totalSteps;
+            
+            updateQuizUI();
+        }
+
+        /* Envío y Procesamiento de Resultados del Quiz */
+        function handleQuizSubmit(event) {
+            event.preventDefault();
+            
+            // Obtención de datos del Lead
+            const name = document.getElementById('lead-name').value;
+            const email = document.getElementById('lead-email').value;
+            const phone = document.getElementById('lead-phone').value;
+            
+            // Lógica de cálculo de riesgo basada en respuestas
+            const r1 = document.querySelector('input[name="p1"]:checked')?.value;
+            const r2 = document.querySelector('input[name="p2"]:checked')?.value;
+            const r3 = document.querySelector('input[name="p3"]:checked')?.value;
+            const r4 = document.querySelector('input[name="p4"]:checked')?.value;
+            const r5 = document.querySelector('input[name="p5"]:checked')?.value;
+            
+            let noCount = 0;
+            if (r1 === 'no' || r1 === 'ns') noCount++;
+            if (r2 === 'no' || r2 === 'parcial') noCount++;
+            if (r3 === 'no' || r3 === 'tramite') noCount++;
+            if (r4 === 'no') noCount++;
+            
+            // Ocultar formulario de quiz
+            document.getElementById('interactive-quiz-form').classList.add('d-none');
+            document.getElementById('quiz-progress-container').classList.add('d-none');
+            document.getElementById('quiz-navigation').classList.add('d-none');
+            
+            // Mostrar bloque de resultados
+            const resultBox = document.getElementById('quiz-result-container');
+            resultBox.classList.remove('d-none');
+            
+            const badge = document.getElementById('risk-badge');
+            const title = document.getElementById('risk-title');
+            const desc = document.getElementById('risk-description');
+            const recs = document.getElementById('risk-recommendations');
+            
+            // Construir Reporte Dinámico
+            if (noCount >= 3) {
+                badge.style.backgroundColor = "rgba(220, 38, 38, 0.2)";
+                badge.style.color = "#fca5a5";
+                badge.style.border = "1px solid rgba(220, 38, 38, 0.3)";
+                badge.innerHTML = `<i class="fa-solid fa-triangle-exclamation"></i> Riesgo Laboral Crítico`;
+                title.innerText = `¡Alerta, ${name}! Tu empresa tiene vulnerabilidades severas.`;
+                desc.innerText = `Según tus respuestas, cuentas con vacíos documentales significativos en horas extras, control de parafiscales o pagos de nómina en divisas. Ante una inspección del Ministerio de Trabajo o INPSASEL, el riesgo de una sanción económica es extremadamente elevado.`;
+                recs.innerHTML = `
+                    <li class="mb-3 d-flex align-items-start gap-2"><i class="fa-solid fa-circle-xmark text-danger mt-1"></i> No cuentas con solvencia actualizada o registro correcto de nómina mixta.</li>
+                    <li class="mb-3 d-flex align-items-start gap-2"><i class="fa-solid fa-arrow-right mt-1" style="color: var(--brand-teal-light) !important;"></i> <strong>Paso 1:</strong> Es urgente auditar los recibos donde manejas bonos o sueldos en dólares.</li>
+                    <li class="mb-1 d-flex align-items-start gap-2"><i class="fa-solid fa-arrow-right mt-1" style="color: var(--brand-teal-light) !important;"></i> <strong>Paso 2:</strong> Debes estructurar el libro oficial de Horas Extras de inmediato.</li>
+                `;
+            } else if (noCount >= 1) {
+                badge.style.backgroundColor = "rgba(245, 158, 11, 0.2)";
+                badge.style.color = "#fde047";
+                badge.style.border = "1px solid rgba(245, 158, 11, 0.3)";
+                badge.innerHTML = `<i class="fa-solid fa-triangle-exclamation"></i> Riesgo Laboral Moderado`;
+                title.innerText = `Buen trabajo, ${name}. Sin embargo, detectamos vulnerabilidades.`;
+                desc.innerText = `Tu organización posee estructuras básicas de nómina, pero carece de un blindaje completo. Pequeños errores en las declaraciones de INCES o la falta de comités de LOPCYMAT activos suelen ser el foco que aprovechan los inspectores estatales para sancionar.`;
+                recs.innerHTML = `
+                    <li class="mb-3 d-flex align-items-start gap-2"><i class="fa-solid fa-circle-exclamation text-warning mt-1"></i> Existen trámites parafiscales inconclusos o sin respaldo documental.</li>
+                    <li class="mb-3 d-flex align-items-start gap-2"><i class="fa-solid fa-arrow-right mt-1" style="color: var(--brand-teal-light) !important;"></i> <strong>Recomendación:</strong> Organiza la carpeta de solvencias oficiales vigentes de inmediato.</li>
+                    <li class="mb-1 d-flex align-items-start gap-2"><i class="fa-solid fa-arrow-right mt-1" style="color: var(--brand-teal-light) !important;"></i> <strong>Recomendación:</strong> Formaliza las reuniones bimensuales del comité de seguridad laboral.</li>
+                `;
+            } else {
+                badge.style.backgroundColor = "rgba(16, 185, 129, 0.2)";
+                badge.style.color = "#a7f3d0";
+                badge.style.border = "1px solid rgba(16, 185, 129, 0.3)";
+                badge.innerHTML = `<i class="fa-solid fa-circle-check"></i> Blindaje Laboral Óptimo`;
+                title.innerText = `¡Felicitaciones, ${name}! Tu empresa está en excelente estado.`;
+                desc.innerText = `Presentas una gestión admirable y apegada a la LOTTT. A pesar de contar con un perfil de riesgo bajo, recuerda que las normativas en Venezuela se reforman con rapidez. Mantener una auditoría preventiva externa periódica garantizará tu tranquilidad a largo plazo.`;
+                recs.innerHTML = `
+                    <li class="mb-3 d-flex align-items-start gap-2"><i class="fa-solid fa-circle-check text-success mt-1"></i> Cumples con la mayoría de parámetros elementales de la LOTTT.</li>
+                    <li class="mb-1 d-flex align-items-start gap-2"><i class="fa-solid fa-arrow-right mt-1" style="color: var(--brand-teal-light) !important;"></i> <strong>Sugerencia:</strong> Continúa capacitando periódicamente al equipo de administración in-company.</li>
+                `;
+            }
+            
+            showToast("Reporte de riesgo generado con éxito.");
+        }
+
+        function resetQuiz() {
+            currentStep = 1;
+            document.getElementById('interactive-quiz-form').reset();
+            document.getElementById('interactive-quiz-form').classList.remove('d-none');
+            document.getElementById('quiz-result-container').classList.add('d-none');
+            updateQuizUI();
+        }
+
+        /* Notificación Custom Toast para evitar usar alert() */
+        function showToast(message) {
+            const toastEl = document.getElementById('liveToast');
+            const msgSpan = document.getElementById('toast-message');
+            msgSpan.innerText = message;
+            
+            const toast = new bootstrap.Toast(toastEl, { delay: 3500 });
+            toast.show();
+        }
+
+        /* Lógica del Modal de Reserva de Diagnóstico */
+        function openBookingModal() {
+            const modal = document.getElementById('booking-modal');
+            modal.classList.remove('d-none');
+        }
+
+        function closeBookingModal() {
+            const modal = document.getElementById('booking-modal');
+            modal.classList.add('d-none');
+            // Resetear el formulario para que vuelva a estar visible en la siguiente apertura
+            document.getElementById('booking-internal-form').classList.remove('d-none');
+            document.getElementById('booking-success').classList.add('d-none');
+        }
+
+        function handleBookingSubmit(event) {
+            event.preventDefault();
+            
+            const date = document.getElementById('book-date').value;
+            const time = document.getElementById('book-time').value;
+            
+            document.getElementById('selected-date-str').innerText = date;
+            document.getElementById('selected-time-str').innerText = time;
+            
+            // Cambiar de pantalla del formulario al éxito
+            document.getElementById('booking-internal-form').classList.add('d-none');
+            document.getElementById('booking-success').classList.remove('d-none');
+            
+            showToast("Cita de diagnóstico solicitada exitosamente.");
+        }
+
+        // Ejecutar configuración inicial al cargar la página
+        window.onload = function () {
+            initTheme();
+            updateQuizUI();
+        }
+    </script>
+</body>
+</html>
